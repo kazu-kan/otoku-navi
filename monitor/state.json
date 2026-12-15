@@ -259,7 +259,9 @@
   "https://prtimes.jp/main/html/rd/p/000001046.000032321.html",
   "https://prtimes.jp/main/html/rd/p/000001047.000032321.html",
   "https://prtimes.jp/main/html/rd/p/000001048.000032321.html",
-  "https://prtimes.jp/main/html/rd/p/000001050.000032321.html"
+  "https://prtimes.jp/main/html/rd/p/000001050.000032321.html",
+  "https://prtimes.jp/main/html/rd/p/000001052.000032321.html",
+  "https://prtimes.jp/main/html/rd/p/000001055.000032321.html"
  ],
  "reminded": [
   "pr:000000956000032321:end",
@@ -277,5 +279,5 @@
  ],
  "store_hash": null,
  "store_error": true,
- "last_run": "2026-12-14 19:28"
+ "last_run": "2026-12-16 01:23"
 }
